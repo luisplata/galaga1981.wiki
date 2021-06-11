@@ -1,12 +1,14 @@
-To consume the Factory use this
+To consume the Builder use this
 
-`[SerializeField] private FactoryProjectilesConfiguration factoryProjectilesConfiguration;`
+`ShipBuilder shipBuilder = factory.Create(shipConfigurationLocal.ShipId.Id)
+                           .WithPosition(spawnLocation.position)
+                           .WithRotation(spawnLocation.rotation)
+                           .WithTypeOfInput(TypeOfInput.MachineInput)
+                           .WithShipConfiguration(shipConfigurationLocal)
+                           .WithPrefabProjectile(shipConfigurationLocal.ProjectileId)
+                           .WithCurve(shipConfigurationLocal.Curve);`
 
-`private FactoryProjectiles factoryProjectiles;`
-
-`factoryProjectiles = new FactoryProjectiles(Instantiate(factoryProjectilesConfiguration));`
-
-`Projectile projectile = factoryProjectiles.Create(concurrentProjectil.Id, transformToPointShoot.position, transformToPointShoot.rotation);`
+`ShipControllerMediator enemiShip = shipBuilder.Build();`
 
 Ref
-https://thepowerups-learning.com/patrones-de-diseno-factory-method/
+https://thepowerups-learning.com/patrones-de-diseno-builder/
