@@ -3,4 +3,4 @@
 # so we don't think of you negatively
 
 ## Entities diagram
-![alt text](url)
+![alt text](Images/EntitiesDiagramGalaga.png)
