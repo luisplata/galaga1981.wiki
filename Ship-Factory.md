@@ -1,4 +1,4 @@
-For consumer The Factory use this
+To consume the Factory use this.
 
 `[SerializeField] private ShipConfiguration shipConfiguration;`
 
