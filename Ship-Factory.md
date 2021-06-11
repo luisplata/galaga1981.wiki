@@ -7,3 +7,6 @@ To consume the Factory use this.
 `ShipFactory factory = new ShipFactory(Instantiate(shipConfiguration));`
 
 `ShipBuilder shipBuilder = factory.Create(shipId.Id)`
+
+ref
+https://thepowerups-learning.com/patrones-de-diseno-factory-method/
