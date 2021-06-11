@@ -5,6 +5,6 @@
 ## Entities diagram
 ![alt text](Images/EntitiesDiagramGalaga.png)
 
-SRC [Source](Images/EntitiesDiagramGalaga.drawio)
+SRC <Images/EntitiesDiagramGalaga.drawio>
 
 Open in https://app.diagrams.net
