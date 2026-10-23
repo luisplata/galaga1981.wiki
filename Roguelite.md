@@ -18,8 +18,8 @@
 | Movimiento | ✅ cerrado | **X-only en oleadas**, **Y libre en boss**. Transición con input bloqueado + lerp. |
 | Boss | ✅ cerrado | Cada **8 niveles**, bullethell, 3 fases. |
 | Mejoras no estadísticas | ✅ cerrado | Escudos, láseres, drones, órbitas, área, tiempo. Mínimo 12 en el primer slice. |
-| Vidas | 🟡 propuesta | 3 vidas. Golpe = -1 vida + 1.5 s i-frames + limpieza de balas cercanas. |
-| Captura del tractor | 🟡 propuesta | -1 vida. Hoy no cuesta nada y por eso el tractor es decorativo. |
+| Vidas | ✅ implementado en M3 U1 | 3 vidas. Golpe = -1 vida + 1.5 s i-frames + blink. |
+| Captura del tractor | ✅ implementado en M3 U1 | -1 vida. Deja de ser decorativo. |
 | Habilidad activa | 🟡 propuesta | Un botón (dash o bomba). El juego es dodge + build, no disparo manual. |
 | Catálogo | 🟡 propuesta | 24 mejoras al ship, 12-14 en el MVP. |
 | Colisiones de peligro | 🟡 propuesta | **Matemática (distancias), no física**. Física solo para balas propias vs enemigos. |
@@ -237,4 +237,4 @@ FxPool / Starfield / ScorePopup (presentacion)
 
 ## Orden recomendado
 
-Primero **M3-lite** (vidas, GameOver, limpieza de run) porque sin derrota no hay loop. Después el slice A, después el boss. El menú puede esperar: el Home actual alcanza.
+**M3-lite ya está implementado** (vidas, daño, GameOver y retry limpio; commit `3149a83`). Lo que sigue: cerrar M3 (récord, bonus x1.5, escalado, juice) y después el slice A, después el boss. El menú puede esperar: el Home actual alcanza.
